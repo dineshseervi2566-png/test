@@ -1,1 +1,2 @@
-thus version 1 
+this version 2 
+input version 2
